@@ -1,0 +1,1734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facilitator Guide – 2026 League Locally Mock Council Meeting</title>
+
+<style>
+  :root {
+    --navy:    rgb(25, 40, 107);
+    --gold:    rgb(253, 183, 20);
+    --sky:     rgb(150, 192, 230);
+    --olive:   rgb(180, 190, 53);
+    --crimson: rgb(176, 30, 88);
+    --white:   #ffffff;
+    --off-white: #f7f8fc;
+    --light-gray: #eef0f7;
+    --mid-gray: #d0d4e8;
+    --text:    #1a1f3c;
+    --body-text: #2e3250;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: Georgia, serif;
+    background: var(--off-white);
+    color: var(--body-text);
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .page {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: var(--white);
+    box-shadow: 0 4px 40px rgba(25,40,107,0.10);
+  }
+
+  /* ── HEADER ── */
+  .header { background: var(--navy); }
+  .header-accent-bar {
+    height: 8px;
+    background: linear-gradient(90deg,
+      var(--gold) 0% 40%, var(--sky) 40% 60%,
+      var(--olive) 60% 80%, var(--crimson) 80% 100%);
+  }
+  .header-inner {
+    padding: 24px 50px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .seal {
+    width: 60px; height: 60px; border-radius: 50%;
+    background: var(--gold); display: flex; align-items: center;
+    justify-content: center; flex-shrink: 0;
+    box-shadow: 0 0 0 4px rgba(253,183,20,0.3);
+  }
+  .header-text { flex: 1; }
+  .header-text h1 {
+    font-family: Georgia, serif;
+    font-size: 24px; font-weight: 700; color: var(--white); line-height: 1.2;
+  }
+  .header-text .subtitle {
+    font-size: 11px; font-weight: 700; color: var(--gold);
+    letter-spacing: 0.15em; text-transform: uppercase; margin-top: 5px;
+  }
+  .facilitator-badge {
+    flex-shrink: 0;
+    background: var(--crimson); color: var(--white);
+    font-size: 10px; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; padding: 7px 18px; border-radius: 20px;
+  }
+
+  /* ── HOW TO USE BANNER ── */
+  .how-to-use {
+    background: rgba(25,40,107,0.05);
+    border-bottom: 2px solid var(--mid-gray);
+    padding: 16px 50px 20px;
+    font-size: 13px;
+    color: var(--navy);
+    line-height: 1.55;
+  }
+  .how-to-use strong { color: var(--navy); }
+
+  .legend {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    margin-top: 14px;
+    border: 1.5px solid var(--mid-gray);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .legend-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+    font-size: 11px;
+    color: var(--body-text);
+    border-right: 1px solid var(--mid-gray);
+    background: var(--white);
+    line-height: 1.45;
+  }
+  .legend-item:last-child { border-right: none; }
+  .legend-swatch {
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .legend-label { font-weight: 700; font-size: 11.5px; color: var(--navy); display: block; }
+  .legend-desc  { font-size: 10.5px; color: #5a6080; display: block; margin-top: 3px; line-height: 1.4; }
+
+  /* ── MAIN BODY ── */
+  .body { padding: 0 50px 50px; }
+
+  /* ── SCENE HEADER ── */
+  .scene-header {
+    margin: 44px 0 0;
+    padding: 18px 24px;
+    background: var(--navy);
+    border-radius: 8px 8px 0 0;
+    display: flex; align-items: center; gap: 18px;
+  }
+  .scene-number {
+    font-family: Georgia, serif;
+    font-size: 32px; font-weight: 700; color: var(--gold);
+    line-height: 1; flex-shrink: 0;
+    width: 32px; text-align: center;
+  }
+  .scene-title-block h2 {
+    font-family: Georgia, serif;
+    font-size: 17px; font-weight: 700; color: var(--white); line-height: 1.2;
+  }
+  .scene-title-block .objectives {
+    font-size: 11px; color: rgba(255,255,255,0.65);
+    margin-top: 4px; line-height: 1.45;
+  }
+  .scene-body {
+    border: 1.5px solid var(--mid-gray);
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+    margin-bottom: 4px;
+  }
+
+  /* ── SECTION WITHIN SCENE ── */
+  .section {
+    padding: 18px 22px 16px;
+    border-bottom: 1px solid var(--light-gray);
+  }
+  .section:last-child { border-bottom: none; }
+
+  .section-title {
+    display: flex; align-items: center; gap: 10px; margin-bottom: 12px;
+  }
+  .section-icon {
+    width: 28px; height: 28px; border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; flex-shrink: 0;
+  }
+  .icon-setup    { background: rgba(25,40,107,0.12); }
+  .icon-steps    { background: rgba(253,183,20,0.18); }
+  .icon-debrief  { background: rgba(150,192,230,0.35); }
+  .icon-reflect  { background: rgba(180,190,53,0.25); }
+
+  .section-title h3 {
+    font-family: Georgia, serif;
+    font-size: 14px; font-weight: 700; color: var(--navy);
+  }
+
+  /* ── CONTENT BLOCKS ── */
+  p { margin-bottom: 9px; font-size: 13px; line-height: 1.55; }
+  p:last-child { margin-bottom: 0; }
+
+  .fac-note {
+    background: rgba(25,40,107,0.05);
+    border-left: 3px solid var(--navy);
+    border-radius: 0 6px 6px 0;
+    padding: 10px 14px;
+    font-size: 12.5px;
+    margin: 10px 0;
+    color: var(--text);
+    line-height: 1.55;
+  }
+  .fac-note strong { color: var(--navy); }
+
+  .say-this {
+    background: rgba(253,183,20,0.10);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 6px 6px 0;
+    padding: 10px 14px;
+    font-size: 12.5px;
+    margin: 10px 0;
+    font-style: italic;
+    color: #4a3800;
+    line-height: 1.55;
+  }
+  .say-this::before { content: '💬 '; font-style: normal; }
+
+  .debrief-q {
+    background: rgba(150,192,230,0.18);
+    border-left: 3px solid var(--sky);
+    border-radius: 0 6px 6px 0;
+    padding: 10px 14px;
+    margin: 10px 0;
+    line-height: 1.55;
+  }
+  .debrief-q .q-label {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--navy); margin-bottom: 4px;
+  }
+  .debrief-q .q-text {
+    font-size: 13px; font-weight: 600; color: var(--navy);
+    margin-bottom: 6px; line-height: 1.45;
+  }
+  .debrief-q .q-guidance {
+    font-size: 12px; color: #3a4070; line-height: 1.5;
+  }
+  .debrief-q .q-answer {
+    font-size: 12px; color: #3a4070; margin-top: 6px; line-height: 1.5;
+  }
+  .debrief-q .q-answer strong { color: var(--navy); }
+
+  /* ── NEW 3-COLUMN STEP TABLE ── */
+  .step-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    font-size: 12px;
+    table-layout: fixed;
+  }
+  .step-table th {
+    background: var(--navy); color: var(--white);
+    padding: 8px 12px; text-align: left; font-weight: 600;
+    font-size: 11px; letter-spacing: 0.05em;
+    line-height: 1.35;
+  }
+  .step-table td {
+    padding: 10px 12px;
+    vertical-align: top;
+    border-bottom: 1px solid var(--light-gray);
+    line-height: 1.5;
+  }
+  .step-table tr:last-child td { border-bottom: none; }
+  .step-row:nth-child(even) td:first-child,
+  .step-row:nth-child(even) td:last-child { background: var(--off-white); }
+
+  /* Column widths for 3-column layout */
+  .step-table th:nth-child(1), .step-table td:nth-child(1) { width: 34%; }
+  .step-table th:nth-child(2), .step-table td:nth-child(2) { width: 36%; }
+  .step-table th:nth-child(3), .step-table td:nth-child(3) { width: 30%; }
+
+  /* Step & Action cell */
+  .step-action-cell {
+    line-height: 1.5;
+  }
+  .step-number {
+    display: inline-block;
+    font-weight: 700;
+    color: var(--white);
+    background: var(--navy);
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 11px;
+    margin-right: 8px;
+    vertical-align: middle;
+  }
+  .step-role {
+    display: inline-block; background: var(--light-gray);
+    border-radius: 20px; padding: 2px 8px; font-size: 10px;
+    font-weight: 600; color: var(--navy); white-space: nowrap;
+    margin: 1px 3px 1px 0;
+  }
+  .action-text {
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--body-text);
+    line-height: 1.5;
+  }
+
+  /* Flags - now in facilitator column */
+  .step-flag {
+    display: inline-block; font-size: 9px; font-weight: 700;
+    letter-spacing: 0.07em; text-transform: uppercase;
+    padding: 2px 7px; border-radius: 20px; white-space: nowrap;
+    margin-bottom: 6px;
+  }
+  .flag-error    { background: rgba(176,30,88,0.15); color: var(--crimson); }
+  .flag-key      { background: rgba(253,183,20,0.25); color: #7a4e00; }
+  .flag-correct  { background: rgba(180,190,53,0.25); color: #4a5200; }
+  .flag-teach    { background: rgba(150,192,230,0.35); color: #1a4a6b; }
+
+  /* Dialogue cell */
+  .dialogue-cell {
+    background: rgba(253,183,20,0.08);
+    border-left: 3px solid var(--gold);
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: #3a3000;
+  }
+  .dialogue-cell .speaker {
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  /* Facilitator prompts cell */
+  .facilitator-cell {
+    font-size: 11px;
+    line-height: 1.45;
+    color: #4a5070;
+  }
+  .facilitator-cell ul {
+    margin: 0;
+    padding-left: 14px;
+  }
+  .facilitator-cell li {
+    margin-bottom: 3px;
+  }
+  .facilitator-cell li:last-child {
+    margin-bottom: 0;
+  }
+  .redirect-prompt {
+    background: rgba(176,30,88,0.06);
+    border-left: 3px solid var(--crimson);
+    padding: 6px 10px;
+    margin-top: 6px;
+    border-radius: 0 4px 4px 0;
+  }
+  .redirect-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--crimson);
+    margin-bottom: 3px;
+  }
+  .redirect-text {
+    font-size: 10.5px; color: #3a1a24; line-height: 1.4;
+  }
+
+  /* ── KEY TERMS GRID ── */
+  .key-terms-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 10px; margin: 10px 0;
+  }
+  .key-term {
+    background: var(--light-gray); border-radius: 6px;
+    padding: 10px 12px;
+  }
+  .key-term .term { font-weight: 700; color: var(--navy); font-size: 12px; }
+  .key-term .def  { font-size: 11px; color: #4a5070; margin-top: 3px; line-height: 1.45; }
+
+  /* ── TIMING BAR ── */
+  .timing-bar {
+    display: flex; gap: 20px; flex-wrap: wrap;
+    padding: 10px 22px; background: var(--light-gray);
+    border-bottom: 1px solid var(--mid-gray);
+    font-size: 11.5px; align-items: center;
+  }
+  .timing-item { display: flex; align-items: center; gap: 5px; color: var(--navy); font-weight: 600; }
+
+  /* ── LISTS ── */
+  ul.guide-list { padding-left: 18px; margin: 9px 0; }
+  ul.guide-list li { margin-bottom: 6px; font-size: 12.5px; line-height: 1.5; }
+  ul.guide-list li::marker { color: var(--gold); }
+
+  /* ── SUBSECTION LABEL ── */
+  .subsection-label {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--navy);
+    margin: 16px 0 9px; padding-bottom: 4px;
+    border-bottom: 1.5px solid var(--mid-gray);
+  }
+
+  /* ── COLOR STRIP + FOOTER ── */
+  .color-strip {
+    height: 4px;
+    background: linear-gradient(90deg,
+      var(--navy) 0% 20%, var(--gold) 20% 40%,
+      var(--sky) 40% 60%, var(--olive) 60% 80%,
+      var(--crimson) 80% 100%);
+    margin-top: 36px;
+  }
+  .footer {
+    background: var(--navy); padding: 16px 50px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 10px;
+  }
+  .footer p { font-size: 11px; color: rgba(255,255,255,0.6); }
+  .footer strong { color: var(--gold); }
+
+  /* ── LANDSCAPE PAGE SETUP ── */
+  @page { size: 11in 8.5in landscape; margin: 0.4in; }
+
+  @media print {
+    html { width: 100%; }
+    body {
+      background: white;
+      font-size: 11px;
+      line-height: 1.5;
+      width: 100%;
+      overflow: visible;
+      orphans: 3;
+      widows: 3;
+    }
+    .page {
+      box-shadow: none;
+      max-width: 100%;
+      width: 100%;
+      overflow: visible;
+    }
+
+    .header-inner { padding: 12px 0; }
+    .how-to-use   { padding: 10px 0 12px; }
+    .body         { padding: 0 0 28px; }
+    .footer       { padding: 10px 0; }
+
+    .header     { break-inside: avoid; }
+    .how-to-use { break-inside: avoid; }
+
+    .legend {
+      display: grid !important;
+      grid-template-columns: repeat(4, 1fr) !important;
+      break-inside: avoid;
+    }
+    .legend-item { break-inside: avoid; padding: 10px 12px; }
+
+    .scene-header {
+      break-after: avoid;
+      break-inside: avoid;
+      margin-top: 16px;
+    }
+    .timing-bar {
+      break-before: avoid;
+      break-after: avoid;
+      break-inside: avoid;
+    }
+
+    .section       { break-inside: auto; orphans: 3; widows: 3; }
+    .section-title { break-after: avoid; break-inside: avoid; }
+
+    .step-table   { break-inside: auto; }
+    .step-row     { break-inside: avoid; }
+
+    .fac-note  { break-inside: avoid; }
+    .say-this  { break-inside: avoid; }
+    .debrief-q { break-inside: avoid; }
+    .subsection-label { break-after: avoid; }
+
+    .key-term { break-inside: avoid; }
+
+    .color-strip { break-after: avoid; }
+    .footer      { break-before: avoid; break-inside: avoid; }
+
+    p                { margin-bottom: 6px; font-size: 11px; }
+    ul.guide-list li { margin-bottom: 4px; font-size: 11px; }
+    .step-table td   { padding: 7px 10px; font-size: 10.5px; }
+    .step-table th   { padding: 6px 10px; font-size: 10px; }
+    .debrief-q       { margin: 8px 0; }
+    .fac-note, .say-this { margin: 8px 0; padding: 8px 12px; font-size: 11px; }
+    .scene-header    { padding: 14px 20px; }
+    .scene-number    { font-size: 26px; }
+    .scene-title-block h2 { font-size: 14px; }
+    .section         { padding: 14px 18px 12px; }
+  }
+</style>
+</head>
+
+<body>
+<div class="page">
+
+<div class="header">
+  <div class="header-accent-bar"></div>
+  <div class="header-inner">
+    <div class="seal"><span style="font-size:22px; color:#19286b;">⚖</span></div>
+    <div class="header-text">
+      <h1>2026 League Locally Mock Council Meeting</h1>
+      <div class="subtitle">Parliamentary Procedure for Governing Bodies</div>
+    </div>
+    <div class="facilitator-badge">Facilitator Guide</div>
+  </div>
+</div>
+
+<div class="how-to-use">
+  <p><strong>How to use this guide:</strong> The three-column table shows: <strong>(1) Step & Action</strong> — step number, role, and what happens; <strong>(2) Suggested Dialogue</strong> — lines actors can use; <strong>(3) Facilitator Prompts</strong> — flags, teaching points, and redirect scripts. Blank facilitator cells mean no intervention needed.</p>
+
+  <div class="legend">
+    <div class="legend-item">
+      <div class="legend-swatch" style="background: var(--gold);"></div>
+      <div><span class="legend-label">Dialogue Column</span><span class="legend-desc">Suggested lines for actors.</span></div>
+    </div>
+    <div class="legend-item">
+      <div class="legend-swatch" style="background: var(--crimson);"></div>
+      <div><span class="legend-label">Redirect / Error</span><span class="legend-desc">Intentional mistake; redirect if needed.</span></div>
+    </div>
+    <div class="legend-item">
+      <div class="legend-swatch" style="background: var(--olive);"></div>
+      <div><span class="legend-label">Correct</span><span class="legend-desc">Proper procedure — affirm in debrief.</span></div>
+    </div>
+    <div class="legend-item">
+      <div class="legend-swatch" style="background: rgba(150,192,230,0.6);"></div>
+      <div><span class="legend-label">Teaching Point</span><span class="legend-desc">Key concept to reinforce in debrief.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="body">
+
+<!-- ═══════════════════════════ SCENE 1 ═══════════════════════════ -->
+<div class="scene-header">
+  <div class="scene-number">1</div>
+  <div class="scene-title-block">
+    <h2>Public Comment, Consent Agenda &amp; Appeals</h2>
+    <div class="objectives">Public comment rules &nbsp;·&nbsp; Consent agenda procedures &nbsp;·&nbsp; Point of order &nbsp;·&nbsp; Appealing the chair</div>
+  </div>
+</div>
+<div class="scene-body">
+
+  <div class="timing-bar">
+    <div class="timing-item">⏱ <span>Scene run: ~12 min</span></div>
+    <div class="timing-item">💬 <span>Debrief: ~6–7 min</span></div>
+    <div class="timing-item">👥 <span>Roles: Mayor, Clerk, 5 Alders, 1 Citizen</span></div>
+  </div>
+
+  <!-- SETUP -->
+  <div class="section">
+    <div class="section-title">
+      <div class="section-icon icon-setup">📋</div>
+      <h3>Setup &amp; Framing</h3>
+    </div>
+    <p>Before you begin, briefly orient learners:</p>
+    <ul class="guide-list">
+      <li>The scene begins just after the approval of minutes. Item 6 of the agenda, the public comment period, is opening.</li>
+      <li>Everyone should refer to each other by role name (e.g., "Alder 2," "Mayor").</li>
+      <li>This is a learning exercise and the goal is practice not perfection — mistakes are part of the design.</li>
+    </ul>
+    <div class="say-this">"Welcome to the council meeting in Evergreen. We're ready to begin. Mayor, please take it away."</div>
+  </div>
+
+  <!-- FACILITATION MAP -->
+  <div class="section">
+    <div class="section-title">
+      <div class="section-icon icon-steps">🗺</div>
+      <h3>Scene Facilitation Map</h3>
+    </div>
+
+    <table class="step-table">
+      <thead>
+        <tr>
+          <th>Step &amp; Action</th>
+          <th>Suggested Dialogue</th>
+          <th>Facilitator Prompts</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">1</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Calls meeting to order and opens public comment period</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Good evening, everyone, we're going to call this meeting to order and move into our first agenda item, which is our public comment period."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">2</span>
+            <span class="step-role">Citizen</span>
+            <div class="action-text">Raises a concern about parking enforcement — an item <em>not</em> on tonight's agenda</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Citizen:</span> "Honestly, it feels like there's zero parking enforcement anymore—people are parked wherever they want, and nothing ever happens."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <ul><li>Sets up public comment lesson</li><li>Watch Mayor's response</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">3</span>
+            <span class="step-role">Alder 1</span>
+            <div class="action-text">Responds by immediately moving to hire more parking officers — improper action on an un-noticed item</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 1:</span> "You're absolutely right—I've been hearing the same thing from a lot of residents, and it's becoming a real problem. I make a motion to hire additional enforcement officers."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-error">Error</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">Alder 1 is Straying From the Agenda</div>
+              <div class="redirect-text">Pause IF THE MAYOR DOESN'T RULE OUT OF ORDER: "The Mayor allowed a vote on an un-noticed item. What's the rule?" Brief comments OK; formal action requires proper notice.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">4</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Rules the motion out of order; notes brief discussion is permitted, but formal action on un-noticed items is not</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "I'm going to rule that motion out of order. This issue is not listed on tonight's agenda, so while brief comments are permitted, we cannot engage in extensive discussion or take formal action until it's properly noticed for a future meeting."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+            <ul><li>Affirm in debrief</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">5</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Moves to the consent agenda</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Seeing that we have no other individuals who have signed up to speak we'll move to the consent agenda."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">6</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Asks if anyone wishes to remove an item from the consent agenda</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Does anyone wish to remove anything from the consent agenda?"
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">7</span>
+            <span class="step-role">Alder 2</span>
+            <div class="action-text">Requests removal of the data center rezoning item from consent, citing public controversy</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 2:</span> "I'm requesting that the agenda item contemplating a rezone to allow for a data center be removed from the consent agenda—given the level of public interest and controversy, it deserves its own discussion and vote."
+          
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">8</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Calls for a <em>vote</em> on whether to remove the item — incorrect; no vote is required</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Okay, let's take a vote on whether to remove that item."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-error">Error</span>
+            <ul><li>The Mayor's response here is incorrect and sets up point of order as a teaching point</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">9</span>
+            <span class="step-role">Alder 3</span>
+            <div class="action-text">Raises a point of order: no vote is needed to remove an item from the consent agenda</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 3:</span> "Point of order, Mayor — we don't need a vote to remove an item from the consent agenda. A single request is enough."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">Stop Scene if no one raises point of order</div>
+              <div class="redirect-text">"Is a vote required to remove an item from the consent agenda?" Consent = unanimity; any single objection suffices.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">10</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text"><em>Incorrectly</em> rules the point of order not well taken and moves toward a vote</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "The chair will rule that point of order is NOT well taken. Any action of the body requires a vote, and removing an item from the consent agenda affects how we proceed."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-error">Error</span>
+            <ul><li>Let play out — sets up appeal</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">11</span>
+            <span class="step-role">Alder 3</span>
+            <div class="action-text">Appeals the chair's decision</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 3:</span> "I appeal the chair's decision."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">Stop the scene if no one appeals</div>
+              <div class="redirect-text">"Alder 3, you disagree with the ruling. What are your options under Robert's Rules?"</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">12</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Addresses the appeal and states the question</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "An appeal has been made. The question before the body is: shall the decision of the chair stand?"<br><br><span class="speaker">Mayor:</span> "I'll note for the record that data centers are a positive development opportunity for the city, and I don't believe there is controversy here. And again, any action of the body requires a vote."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+            <ul><li>Mayor may explain reasoning</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">13</span>
+            <span class="step-role">Alder 3</span>
+            <div class="action-text">Argues the rules don't require a vote — any member can remove an item from consent</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 3:</span> "Under our rules, any member has the right to request that an item be taken off the consent agenda. Consent implies unanimous consent, and it clearly isn't unanimous if even one member objects. This item should not remain on consent."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">14</span>
+            <span class="step-role">Alder 1</span>
+            <div class="action-text">Sides with the Mayor</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 1:</span> "Nope, I agree. One member can't decide something on behalf of the body. We need to vote on whether to remove this from the consent agenda."
+          </td>
+          <td class="facilitator-cell"></td>
+<span class="step-flag flag-error">Error</span>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">15</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Calls for a vote on the appeal</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "I have no further comments and seeing no further discussion, we'll move to a vote."<br><br><span class="speaker">Mayor:</span> "The question is shall the decision of the chair stand?"<br><br><span class="speaker">Mayor:</span> "Those in favor of sustaining the chair's decision say aye."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">16</span>
+            <span class="step-role">Alder 1</span>
+            <div class="action-text">Votes aye</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 1:</span> "Aye."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">17</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Asks for votes opposed</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Those opposed say nay."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">18</span>
+            <span class="step-role">Alders 2–5</span>
+            <div class="action-text">Vote no</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alders 2–5:</span> "No."
+          </td>
+          <td class="facilitator-cell">
+            <div class="redirect-prompt">
+              <div class="redirect-label">If Mayor concedes before vote</div>
+              <div class="redirect-text">Fine procedurally. Note for debrief: body is ultimate authority.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">19</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Accepts the outcome and removes the data center item from consent. <strong>End scene.</strong></div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "The decision of the chair has been reversed. The data center item will be removed from the consent agenda for further discussion."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+            <ul><li>Transition to debrief</li></ul>
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+  <!-- DEBRIEF -->
+  <div class="section">
+    <div class="section-title">
+      <div class="section-icon icon-debrief">💬</div>
+      <h3>Debrief &amp; Reflection</h3>
+    </div>
+    <p>Start with a general debrief to open the room organically, then guide into the specific teaching points.</p>
+
+    <div class="subsection-label">General Reflection — Open the Room First</div>
+
+    <div class="debrief-q">
+      <div class="q-label">General Question</div>
+      <div class="q-text">What stood out to you, and in those moments, where did you feel clear on what to do versus unsure?</div>
+      <div class="q-guidance">Was there a moment that felt straightforward or easy to navigate? Or a moment where you found yourself thinking, ‘I’m not totally sure what to do here’?</em></div>
+    </div>
+    <div class="subsection-label">Targeted Teaching Points</div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Public Comment</div>
+      <div class="q-text">Do you think the body handled the citizen's comments properly? What are the actual limits on responding to public comment?</div>
+      <div class="q-answer"><strong>Key points:</strong> Public comment is permitted but not required. Brief responses are fine; formal action on un-noticed items is not. Alder 1's motion was out of order for exactly this reason. The item needs to be properly noticed on a future agenda before the body can act.</div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Consent Agenda</div>
+      <div class="q-text">How should you evaluate whether an item belongs on the consent agenda? How do you balance removing an item with keeping the meeting efficient?</div>
+      <div class="q-answer"><strong>Key points:</strong> Consent agendas are for routine, non-controversial items. One member's request is enough to remove an item — no vote. If you're concerned about debate running long later, the previous question motion is the right efficiency tool because it can be used to put a vote to end debate before the body.</div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Appealing the Chair</div>
+      <div class="q-text">What does the appeal process tell us about where authority actually rests in a governing body?</div>
+      <div class="q-answer"><strong>Key points:</strong> The appeal — not arguing or ignoring the ruling — is the proper mechanism for disagreement with a chair's ruling (rather than among members of the body). It's voted on by the full body. That the chair can be overruled by a majority is a foundational principle: ultimate authority rests with the body, not the chair.</div>
+    </div>
+  </div>
+
+</div><!-- /scene 1 body -->
+
+
+<!-- ═══════════════════════════ SCENE 2 ═══════════════════════════ -->
+<div class="scene-header">
+  <div class="scene-number">2</div>
+  <div class="scene-title-block">
+    <h2>Staying on Topic, Debate &amp; Stopping Debate</h2>
+    <div class="objectives">Staying on topic &nbsp;·&nbsp; Civility &amp; decorum &nbsp;·&nbsp; Obtaining the floor &nbsp;·&nbsp; Previous question &nbsp;·&nbsp; Conflict of interest &nbsp;·&nbsp; Roll call votes</div>
+  </div>
+</div>
+<div class="scene-body">
+
+  <div class="timing-bar">
+    <div class="timing-item">⏱ <span>Scene run: ~18 min</span></div>
+    <div class="timing-item">💬 <span>Debrief: ~8–10 min</span></div>
+    <div class="timing-item">👥 <span>Roles: Mayor, Clerk, 5 Alders</span></div>
+  </div>
+
+  <!-- SETUP -->
+  <div class="section">
+    <div class="section-title">
+      <div class="section-icon icon-setup">📋</div>
+      <h3>Setup &amp; Framing</h3>
+    </div>
+    <p>This is the longest and most complex scene. Orient learners clearly:</p>
+    <ul class="guide-list">
+      <li>In this scene, we're picking up on item 9 of the Evergreen council meeting. The body is now taking up the data center rezoning item that was removed from the consent agenda in Scene 1.</li>
+      <li>The motion to approve the rezoning has been made and seconded — discussion on the motion is about to begin.</li>
+      <li>Remind participants: learning moments will come from mistakes. Let the scene run even when things go sideways.</li>
+    </ul>
+    <div class="say-this">"We're resuming the meeting. The data center rezoning item is now before the body. A motion has been made and seconded. We're opening discussion on the motion at hand."</div>
+  </div>
+
+  <!-- FACILITATION MAP -->
+  <div class="section">
+    <div class="section-title">
+      <div class="section-icon icon-steps">🗺</div>
+      <h3>Scene Facilitation Map</h3>
+    </div>
+
+    <table class="step-table">
+      <thead>
+        <tr>
+          <th>Step &amp; Action</th>
+          <th>Suggested Dialogue</th>
+          <th>Facilitator Prompts</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">1</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Opens discussion on the rezoning motion</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "The motion on the floor is to approve the rezoning to allow for a data center. Discussion is now open."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">2</span>
+            <span class="step-role">Alder 2</span>
+            <div class="action-text">Raises concerns — utility costs, traffic, tax breaks</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 2:</span> "I'm concerned about the utility infrastructure burden, the traffic impacts, and the substantial tax breaks we'd be granting. We're being asked to approve a rezoning with major long-term implications, and I don't think we've adequately considered the costs."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">3</span>
+            <span class="step-role">Alder 1</span>
+            <div class="action-text">Responds without being recognized by the chair</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 1:</span> "Those concerns are overblown. The economic benefits far outweigh any costs."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-error">Error</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">PAUSE the SCENE IF Mayor doesn't address</div>
+              <div class="redirect-text">"Did Alder 1 obtain the floor?" Members must be recognized before speaking.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">4</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Gently reminds Alder 1 to seek recognition before speaking</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Alder 1, I appreciate your input, but please seek recognition before speaking."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">5–6</span>
+            <span class="step-role">Alder 1</span>
+            <div class="action-text">Properly seeks and receives recognition; argues for the rezoning</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 1:</span> "Mayor, may I speak?"<br><br><span class="speaker">Mayor:</span> "You have the floor."<br><br><span class="speaker">Alder 1:</span> "I believe in economic development. This data center is expected to create 200 jobs and generate significant tax revenue. The benefits far outweigh any infrastructure costs."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <ul><li>Obtaining the floor</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">7–8</span>
+            <span class="step-role">Alder 3</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Seeks recognition; raises environmental and property value concerns</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 3:</span> "I'd like to be recognized."<br><br><span class="speaker">Mayor:</span> "Go ahead, Alder 3."<br><br><span class="speaker">Alder 3:</span> "There are serious environmental implications here — noise, cooling systems, and potential groundwater impacts. And property values in the surrounding residential areas could decline significantly."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">9–10</span>
+            <span class="step-role">Alder 1</span>
+            <div class="action-text">Drifts off topic — begins criticizing Alder 3's position on a prior issue</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 1:</span> "Mayor."<br><br><span class="speaker">Mayor:</span> "Alder 1."<br><br><span class="speaker">Alder 1:</span> "You know, it's hard to take Alder 3 seriously on economic development when they supported spending $50,000 on a sculpture garden in a city park last year."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-error">Error</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">If no one calls out</div>
+              <div class="redirect-text">"Is that comment relevant to the rezoning?" Members must confine remarks to pending question.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">11</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Redirects Alder 1 back to the topic</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Alder 1, let's keep our comments relevant to the rezoning motion."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">12</span>
+            <span class="step-role">Alder 1</span>
+            <div class="action-text">Continues with a personal attack on Alder 3's judgment</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 1:</span> "Fine, but it's clear that Alder 3's judgment on fiscal matters is questionable at best."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-error">Error</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">If no point of order</div>
+              <div class="redirect-text">"Is a personal critique appropriate in debate?" Debate must remain impersonal.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">13</span>
+            <span class="step-role">Alder 3</span>
+            <div class="action-text">Raises a point of order on decorum</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 3:</span> "Point of order — the member is making personal attacks, not addressing the motion."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <ul><li>Decorum in debate</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">14</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Sustains the point of order and warns Alder 1</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "The point of order is well taken. Alder 1, please address the motion, not other members."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">15–16</span>
+            <span class="step-role">Alder 4</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Seeks recognition; speaks in favor of the rezoning</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 4:</span> "May I be recognized?"<br><br><span class="speaker">Mayor:</span> "Alder 4, go ahead."<br><br><span class="speaker">Alder 4:</span> "I support this rezoning. The data center will bring jobs and revenue — that's good for the community."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">17–18</span>
+            <span class="step-role">Alder 2</span>
+            <div class="action-text">Seeks recognition; continues raising concerns</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 2:</span> "I'd like to be recognized."<br><br><span class="speaker">Mayor:</span> "Go ahead."<br><br><span class="speaker">Alder 2:</span> "I want to reiterate: we're talking about significant infrastructure investments and long-term maintenance obligations. I don't think we've done enough due diligence."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">19</span>
+            <span class="step-role">Alder 1</span>
+            <div class="action-text">Moves the previous question (to end debate)</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 1:</span> "I move the previous question."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">If Mayor allows debate on it</div>
+              <div class="redirect-text">"Is the previous question debatable?" No — goes straight to 2/3 vote.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">20</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Properly handles the motion: states it's not debatable, requires 2/3</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "The previous question has been moved. This motion is not debatable and requires a two-thirds vote. All in favor of ending debate, say aye."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">21</span>
+            <span class="step-role">Alders 1, 4, 5</span>
+            <div class="action-text">Vote aye</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alders 1, 4, 5:</span> "Aye."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">22</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Calls for nays</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "All opposed, say nay."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">23</span>
+            <span class="step-role">Alders 2, 3</span>
+            <div class="action-text">Vote nay</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alders 2, 3:</span> "Nay."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">24</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Declares the motion passed — but 3–2 is not 2/3</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "The ayes have it. Debate is closed."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-error">Error</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">If no one catches</div>
+              <div class="redirect-text">"Did we hit the threshold?" 2/3 of 5 = 3.33; need 4 votes.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">25</span>
+            <span class="step-role">Alder 3</span>
+            <div class="action-text">Raises a point of order: 3–2 does not meet 2/3</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 3:</span> "Point of order — three votes is not two-thirds of five. The motion fails."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <ul><li>2/3 threshold math</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">26</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Acknowledges the error; debate continues</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "The point is well taken. The motion to end debate fails. Debate will continue."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">27</span>
+            <span class="step-role">Alder 5</span>
+            <div class="action-text">Discloses a conflict of interest — their employer works with data center developers</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 5:</span> "Before we go further, I need to disclose that my employer does some IT work for companies that build data centers. I don't think it affects my judgment, but I wanted to be transparent."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">If no one asks about recusal</div>
+              <div class="redirect-text">"Should Alder 5 recuse?" Let group discuss. Disclosure required; recusal is personal legal determination.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">28</span>
+            <span class="step-role">Alder 2</span>
+            <div class="action-text">Asks whether Alder 5 should recuse</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 2:</span> "Given that disclosure, should you be voting on this?"
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">29</span>
+            <span class="step-role">Alder 5</span>
+            <div class="action-text">Declines to recuse — believes there is no direct conflict</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 5:</span> "I don't believe I have a direct financial interest in this particular project. I'll participate."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">30</span>
+            <span class="step-role">Alder 3</span>
+            <div class="action-text">Requests a roll call vote on the rezoning</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 3:</span> "I request a roll call vote."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <ul><li>OML: any member can demand roll call</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">31</span>
+            <span class="step-role">Mayor</span>
+            <span class="step-role">Clerk</span>
+            <div class="action-text">Orders a roll call vote; Clerk calls the roll; result is 3–2 in favor</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "A roll call has been requested. Clerk, please call the roll."<br><br><span class="speaker">Clerk:</span> "Alder 1?" / "Aye." / "Alder 2?" / "Nay." / "Alder 3?" / "Nay." / "Alder 4?" / "Aye." / "Alder 5?" / "Aye."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">32</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Announces the result: motion passes 3–2. <strong>End scene.</strong></div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "The motion passes 3–2. The rezoning is approved."
+          </td>
+          <td class="facilitator-cell">
+            <ul><li>Transition to debrief</li></ul>
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+  <!-- DEBRIEF -->
+  <div class="section">
+    <div class="section-title">
+      <div class="section-icon icon-debrief">💬</div>
+      <h3>Debrief &amp; Reflection</h3>
+    </div>
+    <p>Allow 8–10 minutes. This scene covers several procedural concepts; don't rush.</p>
+
+    <div class="subsection-label">General Reflection — Open the Room First</div>
+
+    <div class="debrief-q">
+      <div class="q-label">General Question</div>
+      <div class="q-text">What stood out in this scene? Where did the meeting flow break down?</div>
+      <div class="q-guidance">Common observations: failure to seek recognition, personal attacks, the previous question threshold error. If the room is quiet: <em>"Was there a moment where you felt the meeting got off track?"</em></div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">General Question</div>
+      <div class="q-text">What was done correctly, and what was done incorrectly?</div>
+      <div class="q-guidance">Let learners identify errors before you name them. Correct: Mayor's redirections, Alder 3's point of order on decorum, roll call request. Incorrect: speaking without recognition, off-topic comments, 2/3 threshold error.</div>
+    </div>
+
+    <div class="subsection-label">Targeted Teaching Points</div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Obtaining the Floor</div>
+      <div class="q-text">Why does a member need to be recognized before speaking?</div>
+      <div class="q-answer"><strong>Key points:</strong> Recognition ensures orderly debate and gives all members fair access to the floor. Without this rule, assertive personalities dominate. The chair controls the flow of debate by recognizing speakers.</div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Staying on Topic</div>
+      <div class="q-text">What's wrong with referencing unrelated past votes or making personal comments?</div>
+      <div class="q-answer"><strong>Key points:</strong> Debate must be confined to the pending question. Bringing up unrelated history derails the meeting and can be used to manipulate perceptions. Personal attacks violate decorum and erode trust.</div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Previous Question</div>
+      <div class="q-text">What is the previous question motion, and why does it require a 2/3 vote?</div>
+      <div class="q-answer"><strong>Key points:</strong> The previous question ends debate immediately and forces a vote on the pending motion. Because cutting off debate restricts minority rights, it requires a supermajority. Three of five is not 2/3 — you need four.</div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Conflict of Interest</div>
+      <div class="q-text">Who decides whether a member should recuse? What's the body's role?</div>
+      <div class="q-answer"><strong>Key points:</strong> The individual member determines whether recusal is required under applicable law. The body cannot force recusal (except by law or ordinance). Disclosure is always appropriate; recusal is a personal legal determination.</div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Roll Call Votes</div>
+      <div class="q-text">When can a roll call vote be requested, and why might a member want one?</div>
+      <div class="q-answer"><strong>Key points:</strong> Under Wisconsin's Open Meetings Law, any member may demand a roll call vote, and the request must be honored. Roll calls create a clear public record of each member's position — useful for transparency, accountability, and legal protection.</div>
+    </div>
+  </div>
+
+</div><!-- /scene 2 body -->
+
+
+<!-- ═══════════════════════════ SCENE 3 ═══════════════════════════ -->
+<div class="scene-header">
+  <div class="scene-number">3</div>
+  <div class="scene-title-block">
+    <h2>Closed Session</h2>
+    <div class="objectives">Entering closed session &nbsp;·&nbsp; Scope of closed session &nbsp;·&nbsp; Voting in closed session &nbsp;·&nbsp; Reconvening in open session</div>
+  </div>
+</div>
+<div class="scene-body">
+
+  <div class="timing-bar">
+    <div class="timing-item">⏱ <span>Scene run: ~14 min</span></div>
+    <div class="timing-item">💬 <span>Debrief: ~8–10 min</span></div>
+    <div class="timing-item">👥 <span>Roles: Mayor, Clerk, 5 Alders, Administrator</span></div>
+  </div>
+
+  <!-- SETUP -->
+  <div class="section">
+    <div class="section-title">
+      <div class="section-icon icon-setup">📋</div>
+      <h3>Setup &amp; Framing</h3>
+    </div>
+    <p>This scene covers closed session — an area with significant legal exposure. Frame it carefully:</p>
+    <ul class="guide-list">
+      <li>The council is considering the purchase of real property for a new city hall. A closed session has been noticed under Wis. Stat. §19.85(1)(e) — negotiating the purchase of public property.</li>
+      <li>The Administrator will be present to provide financial analysis.</li>
+      <li>Remind learners: closed session rules are strict. Mistakes here can create legal liability.</li>
+    </ul>
+    <div class="say-this">"We're entering a closed session to discuss a potential property purchase. Pay close attention to what's allowed — and what isn't."</div>
+  </div>
+
+  <!-- FACILITATION MAP -->
+  <div class="section">
+    <div class="section-title">
+      <div class="section-icon icon-steps">🗺</div>
+      <h3>Scene Facilitation Map</h3>
+    </div>
+
+    <table class="step-table">
+      <thead>
+        <tr>
+          <th>Step &amp; Action</th>
+          <th>Suggested Dialogue</th>
+          <th>Facilitator Prompts</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">1</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Introduces the closed session agenda item</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Moving to our next item — we have a closed session noticed under section 19.85(1)(e) to discuss potential property acquisition for a new city hall."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">2</span>
+            <span class="step-role">Alder 1</span>
+            <div class="action-text">Moves to convene in closed session, stating the exemption</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 1:</span> "I move that we convene in closed session pursuant to Wis. Stat. §19.85(1)(e) for the purpose of deliberating or negotiating the purchase of public property, specifically the potential acquisition of real property for a new city hall."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <ul><li>Proper motion language</li><li>Exemption must be cited</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">3</span>
+            <span class="step-role">Alder 2</span>
+            <div class="action-text">Seconds the motion</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 2:</span> "Second."
+          </td>
+          <td class="facilitator-cell"></td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">4–5</span>
+            <span class="step-role">Mayor</span>
+            <span class="step-role">Clerk</span>
+            <span class="step-role">All Alders</span>
+            <div class="action-text">Mayor asks for discussion, sees none, directs Clerk to call the roll. All five alders vote aye.</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Any discussion? Seeing none. Clerk, please call the roll."<br><br><span class="speaker">Clerk:</span> "Alder 1?" / "Aye." / "Alder 2?" / "Aye." / "Alder 3?" / "Aye." / "Alder 4?" / "Aye." / "Alder 5?" / "Aye."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">If Mayor attempts voice vote</div>
+              <div class="redirect-text">"Is a voice vote sufficient?" OML requires each vote be recorded.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">6</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Announces the unanimous vote and formally declares the body in closed session</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "The motion carries unanimously. We are now in closed session."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">7–8</span>
+            <span class="step-role">Mayor</span>
+            <span class="step-role">Admin</span>
+            <div class="action-text">Mayor asks Administrator to present design concepts — outside the scope of §19.85(1)(e)</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Administrator, before we discuss the purchase, could you walk us through the design concepts for the new building?"<br><br><span class="speaker">Admin:</span> "Certainly. We have two options: a traditional civic building at approximately $12 million, or a more modern design at $15 million."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-error">Error</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">If learner catches this</div>
+              <div class="redirect-text">Affirm: "Good eye — let's note that." Continue; revisit in debrief.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">9–10</span>
+            <span class="step-role">Mayor</span>
+            <span class="step-role">Admin</span>
+            <div class="action-text">Mayor redirects to negotiation strategy. Administrator presents budget figures and recommends a maximum price and initial offer.</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Let's focus on the property acquisition. What's our budget range and negotiation strategy?"<br><br><span class="speaker">Admin:</span> "Based on appraisals, the property is worth approximately $2.1 million. I recommend we authorize a maximum purchase price of $2.3 million, with an initial offer of $1.9 million."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+            <ul><li>Now within scope</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">11–14</span>
+            <span class="step-role">Mayor</span>
+            <span class="step-role">Alder 1</span>
+            <span class="step-role">Alder 2</span>
+            <div class="action-text">Alder 1 pivots to library funding — entirely off-topic. Alder 2 continues.</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Alder 1, thoughts?"<br><br><span class="speaker">Alder 1:</span> "Speaking of that reserve — I've been thinking we should reallocate some of that $100K to expand library programming instead."<br><br><span class="speaker">Alder 2:</span> "I agree. The library has been underfunded for years."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-error">Error</span>
+            <ul><li>Let run briefly</li><li>Sets up scope violation</li></ul>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">15–17</span>
+            <span class="step-role">Alder 3</span>
+            <div class="action-text">Raises a point of order: library funding is outside the scope of the authorizing exemption</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 3:</span> "Point of order — we're here to discuss property acquisition under 19.85(1)(e). Library funding has nothing to do with that. This discussion is out of scope."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">If no one raises point of order</div>
+              <div class="redirect-text">"We're discussing library funding in closed session. Is that within scope?" Guide to exemption stated in motion.</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">18</span>
+            <span class="step-role">Mayor</span>
+            <div class="action-text">Sustains the point of order; returns discussion to purchase strategy</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "The point is well taken. We need to stay within the scope of our closed session authorization. Let's return to the property acquisition."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">19–22</span>
+            <span class="step-role">Alder 2</span>
+            <span class="step-role">Alder 4</span>
+            <span class="step-role">All</span>
+            <div class="action-text">Motion to authorize purchase price and initial offer; seconded; passes by voice vote in closed session</div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Alder 2:</span> "I move that we authorize the Administrator to negotiate with an initial offer of $1.9 million and a maximum of $2.3 million."<br><br><span class="speaker">Alder 4:</span> "Second."<br><br><span class="speaker">Mayor:</span> "All in favor?" / "Aye." / "Opposed?" / [silence] / "Motion carries."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-teach">Teaching Point</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">If someone asks about voting in closed session</div>
+              <div class="redirect-text">Save for debrief: "Good question — let's hold that."</div>
+            </div>
+          </td>
+        </tr>
+
+        <tr class="step-row">
+          <td class="step-action-cell">
+            <span class="step-number">23–25</span>
+            <span class="step-role">Mayor</span>
+            <span class="step-role">Alder 2</span>
+            <div class="action-text">Motion to reconvene in open session; passed; open session declared. <strong>End scene.</strong></div>
+          </td>
+          <td class="dialogue-cell">
+            <span class="speaker">Mayor:</span> "Is there any further business for closed session? Seeing none, I'll entertain a motion to reconvene in open session."<br><br><span class="speaker">Alder 2:</span> "So moved."<br><br><span class="speaker">Mayor:</span> "All in favor?" / "Aye." / "We are now back in open session."
+          </td>
+          <td class="facilitator-cell">
+            <span class="step-flag flag-correct">Correct</span>
+            <div class="redirect-prompt">
+              <div class="redirect-label">If body leaves without vote</div>
+              <div class="redirect-text">"What's required to return to open session?" Formal motion and vote.</div>
+            </div>
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+  <!-- DEBRIEF -->
+  <div class="section">
+    <div class="section-title">
+      <div class="section-icon icon-debrief">💬</div>
+      <h3>Debrief &amp; Reflection</h3>
+    </div>
+    <p>Allow 8–10 minutes. Closed session carries significant legal exposure — take time to reinforce the concepts.</p>
+
+    <div class="subsection-label">General Reflection — Open the Room First</div>
+
+    <div class="debrief-q">
+      <div class="q-label">General Question</div>
+      <div class="q-text">What moments stood out as the scene unfolded? Where did the meeting flow change or require a quick decision?</div>
+      <div class="q-guidance">Common observations: the design discussion, the library tangent, the point of order. If no one mentions the design discussion error, hold it — you'll surface it in the teaching points. Prompt: <em>"Was there anything that happened in closed session that gave you pause?"</em></div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">General Question</div>
+      <div class="q-text">What was done correctly, and what was done incorrectly?</div>
+      <div class="q-guidance">Correct: roll call vote to enter; Mayor's eventual redirect; Alder 3's point of order; formal motion to reconvene. Incorrect: design discussion (outside scope); library funding conversation (outside scope). If learners miss the design error, prompt directly: <em>"What about the Administrator's presentation on design concepts — was that an appropriate topic for this closed session?"</em></div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">General Question</div>
+      <div class="q-text">From a member's perspective, did the procedures affect your confidence in the process? Did anything create confusion or concern?</div>
+      <div class="q-guidance">This often surfaces healthy anxiety about closed session generally. Normalize that caution — members should feel careful here. The discomfort is appropriate.</div>
+    </div>
+
+    <div class="subsection-label">Targeted Teaching Points</div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Entering Closed Session</div>
+      <div class="q-text">Did the body follow the correct procedure to enter closed session? What would have been wrong with a voice vote?</div>
+      <div class="q-answer"><strong>Key points:</strong> Wisconsin Statute §19.85 requires that the vote to enter closed session be taken in a manner that clearly records how each member voted — a voice vote is legally insufficient. This is typically done by roll call. The motion must also state the specific exemption being invoked. Both were done correctly here, which is worth affirming explicitly since they're easy to get wrong.</div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Scope — Design Discussion</div>
+      <div class="q-text">Was the Administrator's presentation on design concepts an appropriate topic for this closed session?</div>
+      <div class="q-answer"><strong>Key points:</strong> §19.85(1)(e) permits closed session for deliberating or negotiating the purchase of public property where competitive or bargaining reasons require confidentiality. Building design does not implicate the city's bargaining position — it is not protected by this exemption and should have been discussed in open session, ideally as a separate noticed agenda item. Pivoting to negotiation strategy was correct; the design discussion itself was not.</div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Scope — Library Funding</div>
+      <div class="q-text">Why was Alder 3's point of order correct when the library discussion started?</div>
+      <div class="q-answer"><strong>Key points:</strong> Closed session discussion must be strictly limited to the topic authorized by the exemption stated in the motion to convene. Library funding has nothing to do with property acquisition negotiation. Straying outside the authorized scope will constitute an Open Meetings Law violation.</div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Voting in Closed Session</div>
+      <div class="q-text">The body voted on the purchase authorization while still in closed session. Was that appropriate — or should it have happened in open session?</div>
+      <div class="q-answer"><strong>Key points:</strong> The general rule is that governing bodies should take action in open session. Closed session is an exception, and voting in closed session is appropriate only when doing so is necessary to preserve the purpose of the closed session.
+
+In this case, the purchase authorization was directly tied to negotiation strategy — the very reason for entering closed session. Taking that vote in open session would undermine the body's bargaining position, so the vote was properly taken in closed session.
+
+This is a limited exception. In most situations, votes should occur in open session.</div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Third-Party Presence</div>
+      <div class="q-text">Was it appropriate for the Administrator to be present? When is it appropriate to include staff or third parties in closed session?</div>
+      <div class="q-answer"><p><strong>Key points:</strong></p>
+<p style="margin:0 0 8px 0;">Staff members whose expertise is necessary for the closed session discussion may be present. The Administrator's presence was appropriate because their knowledge of budget and negotiation parameters was directly relevant.</p>
+<p style="margin:0 0 8px 0;">Third parties (attorneys, consultants, etc.) may also be present when their expertise is needed for the authorized topic. However, the body should be thoughtful about who is in the room — unnecessary attendees can create complications.</p></div>
+    </div>
+
+    <div class="debrief-q">
+      <div class="q-label">Teaching Point: Protecting Yourself</div>
+      <div class="q-text">If you're in a closed session and the discussion goes outside the scope of the exemption, what can you do?</div>
+      <div class="q-answer"><strong>Key points:</strong> (A) Raise a point of order — as Alder 3 did. (B) If the body proceeds improperly, voting against the closed session or the specific improper action can insulate you from liability. (C) Closed session minutes should not be a narrative of what was discussed — but substantive actions taken must be recorded. Minutes remain subject to public records law disclosure after the confidentiality basis no longer applies.</div>
+    </div>
+  </div>
+
+</div><!-- /scene 3 body -->
+
+<!-- KEY TERMS REFERENCE -->
+<div style="margin-top: 32px;">
+  <div class="section-title" style="margin-bottom: 12px;">
+    <div class="section-icon icon-reflect" style="width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:14px;">📖</div>
+    <h3 style="font-family:Georgia,serif;font-size:14px;font-weight:700;color:var(--navy);">Quick Reference — Key Terms</h3>
+  </div>
+  <div class="key-terms-grid">
+    <div class="key-term"><div class="term">Point of Order</div><div class="def">A procedural objection raised when the body is acting outside proper procedure or the noticed agenda. Ruled on by the chair; can be appealed.</div></div>
+    <div class="key-term"><div class="term">Appeal of the Chair</div><div class="def">Any member may appeal a ruling of the chair to the full body. Decided by majority vote. The body's decision is final.</div></div>
+    <div class="key-term"><div class="term">Consent Agenda</div><div class="def">Routine, non-controversial items approved with a single motion. Any single member may request removal — no vote required.</div></div>
+    <div class="key-term"><div class="term">Previous Question</div><div class="def">A motion to immediately end debate and force a vote. Requires a 2/3 majority; not itself debatable.</div></div>
+    <div class="key-term"><div class="term">Unanimous Consent</div><div class="def">A shortcut to approve non-controversial items without a formal vote. A single objection defeats it.</div></div>
+    <div class="key-term"><div class="term">Roll Call Vote</div><div class="def">Each member's name is called and their vote publicly stated and recorded. Under Wisconsin's OML, any member may demand this.</div></div>
+    <div class="key-term"><div class="term">Wis. Stat. §19.85(1)(e)</div><div class="def">Closed session exemption for deliberating or negotiating the purchase of public property where competitive or bargaining reasons require confidentiality.</div></div>
+    <div class="key-term"><div class="term">Scope of Closed Session</div><div class="def">Discussion must be limited to the specific exemption stated in the motion to convene. Straying outside scope may constitute an Open Meetings Law violation.</div></div>
+    <div class="key-term">
+  <div class="term">Conflict of Interest</div>
+  <div class="def">Where a member's personal interests or situation could lead to a violation of the state ethics code. The individual member determines whether recusal is required under applicable law.</div>
+</div>
+    <div class="key-term"><div class="term">Obtaining the Floor</div><div class="def">The process of seeking and receiving recognition from the chair before speaking. A member may not speak without being recognized.</div></div>
+  </div>
+</div>
+
+</div><!-- /body -->
+
+<div class="color-strip"></div>
+<div class="footer">
+  <p>&copy; 2026 <strong>League of Wisconsin Municipalities</strong> &nbsp;·&nbsp; Parliamentary Procedure Training &nbsp;·&nbsp; Facilitator Guide — All Scenes</p>
+  <p>For participant materials, see the Scene 1, 2, and 3 learner guides.</p>
+</div>
+
+</div><!-- /page -->
+</body>
+</html>
